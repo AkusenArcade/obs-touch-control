@@ -31,7 +31,7 @@ function M.technical(): string
 end
 function M.expressive(): string
     local d = theme.desktop()
-    return (d and d.fonts and d.fonts.expressive) or "Spectral"
+    return (d and d.fonts and d.fonts.expressive) or "IBM Plex Serif"
 end
 
 local function lift(hex: string, amount: number): string
